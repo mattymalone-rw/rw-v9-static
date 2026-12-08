@@ -22,8 +22,8 @@ html[data-rw-page] body>*:not(#rw-root):not(script):not(style):not(link){display
 .rw-cue{position:absolute;left:0;right:0;bottom:max(28px,env(safe-area-inset-bottom));text-align:center;color:#191919;font:400 9px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.3em;text-indent:.3em;pointer-events:none;opacity:0;animation:rw-cue-in 900ms ease 1400ms both}
 .rw-cue svg{display:block;width:9px;height:11px;margin:9px auto 0;overflow:visible;text-indent:0;fill:none;stroke:currentColor;stroke-width:.9;stroke-linecap:round;stroke-linejoin:round}
 .rw-cue svg path+path{opacity:.4}
-@keyframes rw-cue-in{from{opacity:0}to{opacity:.85}}
-@media(prefers-reduced-motion:reduce){.rw-cue{animation:none;opacity:.85}}
+@keyframes rw-cue-in{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.rw-cue{animation:none;opacity:1}}
 </style>
 </head>
 <body>
