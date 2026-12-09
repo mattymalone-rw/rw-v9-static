@@ -1,0 +1,85 @@
+/* PROVISIONAL REVIEW FONTS: Rooney hotlinked from Adobe's Typekit (as og-f), Avenir Next from the viewer's system. Not licensed self-hosted assets. */
+@font-face{font-family:"RW Rooney";src:url(https://use.typekit.net/af/946c96/000000000000000077359bf7/31/l?subset_id=2&fvd=n4&v=3) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"RW Avenir";src:local("Avenir Next"),local("AvenirNext-Regular"),local("Avenir Next Regular"),url("./fonts/avenir-next-thai-new-roman.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"RW Avenir";src:local("Avenir Next Italic"),local("AvenirNext-Italic"),url("./fonts/avenir-next-thai-new-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+
+:root{
+  --rw-yellow:#FFDF59;
+  --rw-red:#E91C2D;
+  --rw-cream:#F3EBD8; /* PROVISIONAL: approved cream hex not located */
+  --rw-font-body:"RW Avenir","Avenir Next",Avenir,sans-serif;
+  --rw-font-title:"RW Rooney",serif;
+  --rw-divider:rgba(255,223,89,.40);
+  --rw-card-max-width:1100px;
+}
+html{background:#000;scroll-behavior:smooth}
+body{margin:0;background:#000;color:#fff;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+.rw-sandbox{font-family:var(--rw-font-body);font-weight:400;font-synthesis:none}
+.rw-sandbox *,.rw-sandbox button,.rw-sandbox input{font-family:inherit;font-weight:400}
+.rw-sandbox,.rw-sandbox *,.rw-sandbox *::before,.rw-sandbox *::after{box-sizing:border-box}
+.rw-sandbox .rw-cocktail-title,.rw-sandbox .rw-cocktail-title *{font-family:var(--rw-font-title);font-weight:400}
+.rw-sandbox .rw-optional,.rw-sandbox .rw-optional *{font-family:var(--rw-font-body);font-style:italic}
+.rw-cocktail-title{font-kerning:normal;line-height:1.08}
+.rw-cocktail-title .rw-registration{display:inline-block;margin-inline-start:3px;font-size:.27em;vertical-align:super;line-height:1}
+.rw-navigation .rw-registration{font-size:.65em;vertical-align:super;line-height:1}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:1px solid var(--rw-yellow);outline-offset:4px}
+
+.rw-recipe-card{width:min(100%,var(--rw-card-max-width));margin-inline:auto;padding-inline:24px}
+.rw-masthead-block{padding-top:clamp(18px,3vh,32px)}
+.rw-masthead{display:block;width:min(350px,70%);margin:0 auto}
+.rw-masthead img{display:block;width:100%;height:auto}
+
+.rw-navigation{display:flex;justify-content:space-between;align-items:center;margin-top:clamp(10px,1.6vh,18px);padding-block:6px 14px;border-bottom:1px solid var(--rw-divider)}
+.rw-navigation-group{display:flex;align-items:center;gap:clamp(16px,2.5vw,36px)}
+.rw-nav-item{position:relative;display:inline-flex;align-items:center;min-height:44px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rw-yellow)}
+.rw-nav-left .rw-nav-item[data-nav="og"]{font-size:15px} /* enlarged presence */
+.rw-about-simple{color:var(--rw-cream)}
+.rw-about-topo,.rw-about-topo:visited,.rw-about-topo:hover,.rw-about-topo:focus-visible{color:var(--rw-red)}
+.rw-carbonation{position:absolute;left:0;right:0;top:100%;height:0;pointer-events:none;display:none}
+.rw-nav-item[aria-current="true"] .rw-carbonation{display:block}
+.rw-carbonation canvas{position:absolute;left:0;bottom:-2px}
+
+.rw-og{padding-top:clamp(28px,6vh,64px)}
+.rw-eyebrow{margin:0 0 .35em;font-size:clamp(15px,1.5vw,20px);letter-spacing:.2em;text-transform:uppercase;color:var(--rw-yellow)}
+.rw-cocktail-title{margin:0 0 clamp(28px,5vh,52px);font-size:clamp(2.5rem,5.5vw,5rem);text-transform:uppercase;letter-spacing:.02em}
+.rw-label{margin:0 0 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rw-yellow)}
+.rw-section-title{font-size:clamp(1.4rem,2.5vw,2.25rem)}
+
+.rw-recipe-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.rw-ingredients{padding-inline-end:clamp(24px,4vw,64px)}
+.rw-ingredient-list{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:clamp(16px,2vw,28px);row-gap:clamp(12px,2vh,20px);margin:0;padding:0;list-style:none}
+.rw-ingredient-row{display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:baseline;border:none;font-size:clamp(20px,2vw,28px);line-height:1.2}
+.rw-measurement{text-align:end;font-variant-numeric:tabular-nums}
+.rw-rim-label{margin-top:clamp(28px,5vh,48px)}
+.rw-rim{margin:0;font-size:clamp(16px,1.4vw,19px)}
+
+.rw-sandbox .rw-method{display:flex;flex-direction:column;border-inline-start:1px solid var(--rw-divider);padding-inline-start:clamp(24px,4vw,64px)}
+.rw-method-text{margin:0;font-size:clamp(19px,1.9vw,26px);line-height:1.5}
+.rw-method-text a{color:inherit;border-bottom:1px solid var(--rw-divider)}
+.rw-sandbox .rw-impact{margin:auto 0 0;padding-top:20px;border-block-start:1px solid var(--rw-divider);font-style:italic;font-size:clamp(13px,1.15vw,16px);line-height:1.6;color:rgba(255,255,255,.7);max-width:40ch}
+.rw-method-text{margin-bottom:28px}
+.rw-sandbox .rw-ingredient-row{border:none}
+
+.rw-cue{display:flex;flex-direction:column;align-items:center;gap:10px;margin:clamp(40px,9vh,96px) auto 24px;width:max-content;min-height:44px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--rw-yellow)}
+.rw-cue i{display:block;width:1px;height:30px;background:var(--rw-yellow);opacity:.5}
+.rw-pour{min-height:60vh;display:flex;align-items:center;justify-content:center;padding:24px;border-top:1px solid var(--rw-divider)}
+.rw-pour-note{max-width:44ch;text-align:center;font-size:14px;line-height:1.6;color:rgba(255,255,255,.6)}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rw-sandbox .rw-carbonation{display:none}
+}
+@media (max-width:767px){
+  .rw-recipe-card{width:100%;padding-inline:clamp(20px,6vw,30px)}
+  .rw-recipe-body{grid-template-columns:minmax(0,1fr)}
+  .rw-ingredients{padding-inline-end:0}
+  .rw-sandbox .rw-method{border-inline-start:none;padding-inline-start:0;margin-block-start:28px}
+  .rw-navigation{flex-wrap:wrap;justify-content:center;row-gap:0}
+  .rw-navigation-group{flex-wrap:wrap;justify-content:center;gap:clamp(14px,4vw,24px)}
+  .rw-nav-item{font-size:11px;letter-spacing:.1em}
+  .rw-nav-left .rw-nav-item[data-nav="og"]{font-size:13px}
+  .rw-cocktail-title{font-size:clamp(2.5rem,10vw,3.5rem)}
+  .rw-impact{margin-block-start:28px}
+  .rw-masthead{width:min(260px,70%)}
+}
