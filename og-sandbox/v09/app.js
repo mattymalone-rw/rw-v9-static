@@ -16,8 +16,8 @@ async function validateReliefWaterFonts() {
     } catch { return { font, loaded: false }; }
   }));
   const ready = results.every(r => r.loaded);
-  document.documentElement.dataset.rwFonts = ready ? "ready" : "missing";
-  document.getElementById("rw-font-status").hidden = ready;
+  /* Review build: Rooney is a Typekit hotlink and Avenir Next comes from the system, so a pass here is not a licensed self-hosted asset. */
+  document.documentElement.dataset.rwFonts = ready ? "provisional-loaded" : "missing";
   console.table(results);
   if (!ready) console.warn("PROVISIONAL TYPOGRAPHY: Required licensed Relief Water webfonts are not yet available.");
   return ready;
