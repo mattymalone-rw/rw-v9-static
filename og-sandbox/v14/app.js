@@ -109,7 +109,7 @@ startCarbonation();
 
 
 /* Sticky header height, exposed for scroll-padding-top (brief section 5). */
-const rwHeader = document.querySelector('.rw-sticky');
+const rwHeader = document.querySelector('.rw-sticky-header');
 
 if (rwHeader) {
   const updateHeaderHeight = () => {
