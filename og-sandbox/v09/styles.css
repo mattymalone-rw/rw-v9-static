@@ -1,6 +1,6 @@
-@font-face{font-family:"Rooney";src:url("./fonts/rooney-regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:"Avenir Next Thai New";src:url("./fonts/avenir-next-thai-new-roman.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:"Avenir Next Thai New";src:url("./fonts/avenir-next-thai-new-italic.woff2") format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:"Rooney";src:url("./fonts/rooney-regular.woff2") format("woff2"),url(https://use.typekit.net/af/946c96/000000000000000077359bf7/31/l?subset_id=2&fvd=n4&v=3) format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Avenir Next Thai New";src:url("./fonts/avenir-next-thai-new-roman.woff2") format("woff2"),local("Avenir Next"),local("AvenirNext-Regular"),local("Avenir Next Regular");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Avenir Next Thai New";src:url("./fonts/avenir-next-thai-new-italic.woff2") format("woff2"),local("Avenir Next Italic"),local("AvenirNext-Italic");font-style:italic;font-weight:400;font-display:swap}
 
 :root{
   --rw-black:#000000;
@@ -9,15 +9,13 @@
   /* Primary red fill of the approved masthead asset, measured offline (most frequent opaque red pixel, 54,209 px): rgb(233,27,44). */
   --rw-red:#E91B2C;
   --rw-rule:rgba(255,223,89,.38);
-  --rw-body:"Avenir Next Thai New",Arial,sans-serif;
-  --rw-title:"Rooney",Georgia,serif;
+  --rw-body:"Avenir Next Thai New","Avenir Next",Avenir,sans-serif;
+  --rw-title:"Rooney",serif;
 }
 *{box-sizing:border-box}
 html{background:var(--rw-black);color:var(--rw-cream);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--rw-black);color:var(--rw-cream);font-family:var(--rw-body);font-weight:400;font-synthesis:none;-webkit-font-smoothing:antialiased}
 button,input,select{font:inherit}
-.rw-font-status{padding:8px 16px;background:var(--rw-red);color:#fff;font:400 12px/1.4 Arial,sans-serif;text-align:center}
-.rw-font-status[hidden]{display:none}
 
 .rw-folio{width:min(100% - 80px,1240px);margin-inline:auto}
 .rw-masthead{display:flex;justify-content:center;align-items:center;padding-block:28px 32px}
