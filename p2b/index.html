@@ -21,6 +21,7 @@ html[data-rw-page] body>*:not(#rw-root):not(script):not(style):not(link){display
 @supports not (height:100svh){.rw-intro{--rw-viewport:100vh}.rw-mark{width:max(220px,min(506px,56.14vh,78vw))}}
 .rw-cue{position:absolute;left:0;right:0;bottom:calc(max(28px,env(safe-area-inset-bottom)) - 30.5px);display:flex;justify-content:center;pointer-events:none;opacity:0;animation:rw-cue-in 900ms ease 1400ms both}
 @keyframes rw-cue-in{from{opacity:0}to{opacity:1}}
+@media (min-width:1024px) and (hover:hover){.rw-cue{bottom:calc(max(28px,env(safe-area-inset-bottom)) - 18.5px)}}
 @media(prefers-reduced-motion:reduce){.rw-cue{animation:none;opacity:1}}
 .rw-scroll-cue{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;width:92px;height:64px;padding:0;border:0;background:transparent;color:#191919;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;pointer-events:auto}
 .rw-scroll-label{font:400 9px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.3em;text-indent:.3em;white-space:nowrap;opacity:1}
