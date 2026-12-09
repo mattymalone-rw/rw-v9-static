@@ -110,6 +110,7 @@ if ("IntersectionObserver" in window) {
 
 /* Organic carbonation: hollow bubbles, irregular, independent of any other page. */
 const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+const mobileNav = matchMedia("(max-width: 767px)"); /* v18: mobile-only particle opacity x1.6 (cap 1) */
 let raf = 0, canvas, ctx, bubbles = [], nextAt = 0, W = 0, H = 26;
 function startCarbonation() {
   cancelAnimationFrame(raf);
@@ -144,7 +145,7 @@ function startCarbonation() {
       const x = b.x + Math.sin(b.ph) * b.sw * 2;
       const fade = Math.min(1, (b.y) / 8, (H + 2 - b.y) / 3);
       if (b.y < -3) return false;
-      ctx.strokeStyle = "rgba(243,235,216," + (b.a * Math.max(fade, 0)).toFixed(3) + ")";
+      ctx.strokeStyle = "rgba(243,235,216," + Math.min(1, b.a * (mobileNav.matches ? 1.6 : 1) * Math.max(fade, 0)).toFixed(3) + ")";
       ctx.beginPath(); ctx.arc(x, b.y, b.r, 0, 6.2832); ctx.stroke();
       return true;
     });
