@@ -1,0 +1,89 @@
+@font-face{font-family:"Rooney";src:url(https://use.typekit.net/af/946c96/000000000000000077359bf7/31/l?subset_id=2&fvd=n4&v=3) format("woff2");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Avenir Next Thai New";src:local("Avenir Next"),local("AvenirNext-Regular"),local("Avenir Next Regular");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Avenir Next Thai New";src:local("Avenir Next Italic"),local("AvenirNext-Italic");font-style:italic;font-weight:400;font-display:swap}
+
+:root{
+  --rw-black:#000000;
+  --rw-yellow:#FFDF59;
+  --rw-cream:#F7F4ED;
+  /* Primary red fill of the approved masthead asset, measured offline (most frequent opaque red pixel, 54,209 px): rgb(233,27,44). */
+  --rw-red:#E91B2C;
+  --rw-rule:rgba(255,223,89,.38);
+  --rw-body:"Avenir Next Thai New","Avenir Next",Avenir,sans-serif;
+  --rw-title:"Rooney",serif;
+  --rw-font-title:"Rooney",serif;
+  --rw-font-body:"Avenir Next Thai New","Avenir Next",Avenir,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--rw-black);color:var(--rw-cream);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--rw-black);color:var(--rw-cream);font-family:var(--rw-body);font-weight:400;font-synthesis:none;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit}
+
+.rw-folio{width:min(100% - 80px,1240px);margin-inline:auto}
+.rw-masthead{display:flex;justify-content:center;align-items:center;padding-block:28px 32px}
+.rw-masthead a{display:block;width:min(100%,400px)}
+.rw-masthead img{display:block;width:100%;height:auto}
+
+.rw-nav{display:flex;justify-content:space-between;align-items:center;gap:32px;padding-bottom:24px;border-bottom:1px solid var(--rw-rule)}
+.rw-nav-group{display:flex;align-items:center;gap:clamp(20px,3vw,44px)}
+.rw-nav a{position:relative;display:inline-block;color:var(--rw-yellow);font-family:var(--rw-body);font-size:clamp(11px,.95vw,14px);font-weight:400;letter-spacing:.14em;text-decoration:none;white-space:nowrap}
+.rw-nav .about-simple{color:var(--rw-cream)}
+.rw-nav .about-topo{color:var(--rw-red)}
+.rw-reg{font-size:.65em;vertical-align:super;line-height:1;letter-spacing:0}
+.rw-nav a:focus-visible,.rw-scroll-cue:focus-visible,.rw-method a:focus-visible{outline:1px solid var(--rw-yellow);outline-offset:6px}
+.rw-carbonation{position:absolute;left:0;right:0;top:100%;height:0;pointer-events:none;display:none}
+.rw-nav-item[aria-current="true"] .rw-carbonation{display:block}
+.rw-carbonation canvas{position:absolute;left:0;bottom:-2px}
+
+.rw-recipe{padding-block:clamp(40px,5vw,76px)}
+.rw-eyebrow{margin:0 0 16px;color:var(--rw-yellow);font-family:var(--rw-body);font-size:clamp(18px,1.8vw,24px);font-weight:400;letter-spacing:.20em}
+.rw-title{margin:0 0 clamp(34px,4vw,56px);font-family:var(--rw-title);font-size:clamp(42px,5.5vw,80px);line-height:1.08;font-weight:400;letter-spacing:-.025em}
+.rw-title-ending{white-space:nowrap}
+.rw-title sup{display:inline-block;position:relative;top:-.4em;margin-left:3px;font-family:var(--rw-title);font-size:.32em;vertical-align:super;letter-spacing:0}
+
+.rw-recipe-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.rw-ingredients{padding-right:clamp(28px,4vw,62px)}
+.rw-method-column{display:flex;flex-direction:column;padding-left:clamp(28px,4vw,62px);border-left:1px solid var(--rw-rule)}
+.rw-label{margin:0 0 16px;color:var(--rw-yellow);font-family:var(--rw-body);font-size:clamp(11px,.95vw,14px);font-weight:400;letter-spacing:.14em}
+.rw-ingredient-list{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:clamp(16px,2vw,28px);row-gap:clamp(12px,2vh,20px);margin:0;padding:0;list-style:none}
+.rw-ingredient-row{display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:baseline;border:0;font-size:clamp(20px,2vw,28px);line-height:1.2}
+.rw-measurement{text-align:right;font-variant-numeric:tabular-nums}
+.rw-optional,.rw-optional *{font-style:italic}
+.rw-rim-label{margin-top:clamp(28px,5vh,48px)}
+.rw-rim{margin:0;font-size:clamp(16px,1.4vw,19px)}
+.rw-method-copy{margin:0 0 28px;font-size:clamp(19px,1.9vw,26px);line-height:1.5}
+.rw-method a{color:inherit;text-decoration:none;transition:color .3s}
+.rw-method a:hover{color:var(--rw-yellow)}
+.rw-mission{margin:auto 0 0;padding-top:20px;border-top:1px solid var(--rw-rule);font-style:italic;font-size:clamp(13px,1.15vw,16px);line-height:1.6;color:rgba(247,244,237,.78);max-width:40ch}
+
+/* ---- Quiet Stream scroll cue: copied from P3L; only font, color and width adapted ---- */
+.rw-cue-wrap{display:flex;justify-content:center;margin-top:clamp(40px,9vh,96px)}
+.rw-scroll-cue{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-width:92px;width:auto;height:64px;padding:0 12px;border:0;background:transparent;color:var(--rw-yellow);text-decoration:none;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;pointer-events:auto}
+.rw-scroll-label{font:400 9px/1.5 var(--rw-body);letter-spacing:.3em;text-indent:.3em;white-space:nowrap;opacity:1}
+.rw-scroll-bubbles{display:block;flex:none;margin:3px 0 0;overflow:visible}
+.rw-bubble{opacity:0;animation:none}
+.rw-scroll-cue.is-streaming .rw-bubble{animation:rw-quiet-stream 3.6s linear infinite;animation-fill-mode:both}
+.rw-scroll-cue.is-streaming .rw-bubble-1{animation-delay:0s}
+.rw-scroll-cue.is-streaming .rw-bubble-2{animation-delay:1.2s}
+.rw-scroll-cue.is-streaming .rw-bubble-3{animation-delay:2.4s}
+@keyframes rw-quiet-stream{0%{opacity:0;animation-timing-function:ease-in-out}31.5%{opacity:1;animation-timing-function:ease-in-out}75%,100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.rw-scroll-cue.is-streaming .rw-bubble{animation:none;opacity:.65}}
+
+.rw-pour{min-height:50vh;display:flex;align-items:center;justify-content:center;padding:24px;color:rgba(247,244,237,.6);font-size:14px;text-align:center}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rw-sandbox .rw-carbonation{display:none}}
+/* Mobile: NOT in the supplied spec (cut off). Carried from v08p. */
+@media (max-width:767px){
+  .rw-folio{width:100%;padding-inline:clamp(20px,6vw,30px)}
+  .rw-masthead a{width:min(300px,75%)}
+  .rw-nav{flex-direction:column;gap:0;padding-bottom:14px}
+  .rw-nav-group{flex-wrap:wrap;justify-content:center;gap:0 clamp(14px,4vw,24px)}
+  .rw-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:11px;letter-spacing:.1em}
+  .rw-recipe-grid{grid-template-columns:minmax(0,1fr)}
+  .rw-ingredients{padding-right:0}
+  .rw-method-column{padding-left:0;border-left:0;margin-top:28px}
+  .rw-title{font-size:clamp(2.5rem,10vw,3.5rem)}
+}
+/* Corrective font declarations (v10 brief section 3), mapped to existing markup. */
+.rw-cocktail-title{font-family:var(--rw-font-title,"Rooney",serif);font-weight:400}
+.rw-optional,.rw-optional *{font-style:italic}
